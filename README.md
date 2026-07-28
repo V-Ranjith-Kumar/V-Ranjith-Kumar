@@ -23,3 +23,15 @@ Student at R.M.K. College of Engineering and Technology
 ![Ranjith's GitHub stats](https://github-readme-stats.vercel.app/api?username=V-Ranjith-Kumar&theme=dark&show_icons=true&hide=issues,contribs)
 
 ![Ranjith's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=V-Ranjith-Kumar&bg_color=0d1117&color=c9d1d9&line=51f565&point=ffffff&area=true&hide_border=true)
+
+
+
+---
+
+
+### 🧩 LeetCode Stats
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/RanjithKumar-V?theme=dark&font=Karma&ext=heatmap" width="95%" />
+</p>
+
