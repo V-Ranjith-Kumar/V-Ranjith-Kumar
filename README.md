@@ -25,16 +25,21 @@ Student at R.M.K. College of Engineering and Technology
   <img src="https://skillicons.dev/icons?i=vscode,idea,git,flutter,androidstudio,figma" />
 </p>
 
-### 📊 GitHub Analytics
+### 📊 GitHub And Leetcode Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=V-Ranjith-Kumar&show_icons=true&hide=issues,contribs&theme=dark&title_color=D35400&icon_color=C0392B&text_color=ffffff&bg_color=0d1117&border_color=C0392B" />
-  <img height="170" src="https://leetcard.jacoblin.cool/RanjithKumar-V?theme=dark&font=Karma&ext=contest" />
+
+  <a href="https://leetcode.com/u/RanjithKumar-V/" target="_blank">
+    <img height="170" src="https://leetcard.jacoblin.cool/RanjithKumar-V?theme=dark&font=Karma&ext=contest" />
+  </a>
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=V-Ranjith-Kumar&bg_color=0d1117&color=ffffff&line=D35400&point=ffffff&area=true&hide_border=true" />
 </p>
+
+---
 
 <p align="center">
   <img src="https://hits.dwyl.com/V-Ranjith-Kumar/V-Ranjith-Kumar.svg" />
